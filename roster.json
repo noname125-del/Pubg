@@ -1,0 +1,2092 @@
+{
+  "schema_version": 1,
+  "checked_at": "2026-12-05",
+  "teams": [
+    {
+      "team_id": "team-186",
+      "region": "KR",
+      "display_name": "DN SOOPers",
+      "competition": [
+        "PWS Phase 2",
+        "PGC 2026"
+      ],
+      "roster_as_of": "2026-11-27",
+      "source_url": "https://pubgesports.com/en/teams/186",
+      "checked_at": "2026-12-05",
+      "verification_status": "pgc_profile_and_pre_event_report",
+      "team_profile_url": "https://pubgesports.com/en/teams/186",
+      "team_announcement_url": "https://pubgesports.com/en/news/11316",
+      "roster_crosscheck_url": "https://tips.gg/article/pubg-global-championship-2026-teams-rosters/",
+      "local_asset_path": "logo-186.png",
+      "logo_source_url": "https://wstatic-prod-boc.krafton.com/common/team/20260316/nOE7IQnZ/DNS-SQ-LIGHT%201.png",
+      "verified_at": "2026-12-05",
+      "players": [
+        {
+          "player_id": "player-1275",
+          "nickname": "DIEL",
+          "team_id": "team-186",
+          "status": "pgc_profile_and_pre_event_report",
+          "source_url": "https://pubgesports.com/en/teams/186"
+        },
+        {
+          "player_id": "player-566",
+          "nickname": "Gyumin",
+          "team_id": "team-186",
+          "status": "pgc_profile_and_pre_event_report",
+          "source_url": "https://pubgesports.com/en/teams/186"
+        },
+        {
+          "player_id": "player-567",
+          "nickname": "Heaven",
+          "team_id": "team-186",
+          "status": "pgc_profile_and_pre_event_report",
+          "source_url": "https://pubgesports.com/en/teams/186"
+        },
+        {
+          "player_id": "player-70",
+          "nickname": "Rex",
+          "team_id": "team-186",
+          "status": "pgc_profile_and_pre_event_report",
+          "source_url": "https://pubgesports.com/en/teams/186",
+          "legacy_names": [
+            "REX"
+          ]
+        }
+      ],
+      "pws_roster_image_url": "https://wstatic-prod-boc.krafton.com/common/news/20260908/JtPH13Lc.png"
+    },
+    {
+      "team_id": "team-29",
+      "region": "KR",
+      "display_name": "Gen.G Esports",
+      "competition": [
+        "PWS Phase 2"
+      ],
+      "roster_as_of": "2026-09-08",
+      "source_url": "https://wstatic-prod-boc.krafton.com/common/news/20260908/noScyQ6A.png",
+      "checked_at": "2026-12-05",
+      "verification_status": "pws_official_roster_poster",
+      "team_profile_url": "https://pubgesports.com/en/teams/29",
+      "team_announcement_url": "https://pubgesports.com/ko/news/11059",
+      "roster_crosscheck_url": "https://wstatic-prod-boc.krafton.com/common/news/20260908/noScyQ6A.png",
+      "local_asset_path": "logo-29.png",
+      "logo_source_url": "https://wstatic-prod-boc.krafton.com/common/team/20260316/0sT283K2/GEN-SQ-LIGHT%201.png",
+      "verified_at": "2026-12-05",
+      "players": [
+        {
+          "player_id": "player-181",
+          "nickname": "BeaN",
+          "team_id": "team-29",
+          "status": "pws_official_roster_poster",
+          "source_url": "https://wstatic-prod-boc.krafton.com/common/news/20260908/noScyQ6A.png"
+        },
+        {
+          "player_id": "player-71",
+          "nickname": "Salute",
+          "team_id": "team-29",
+          "status": "pws_official_roster_poster",
+          "source_url": "https://wstatic-prod-boc.krafton.com/common/news/20260908/noScyQ6A.png"
+        },
+        {
+          "player_id": "player-72",
+          "nickname": "seoul",
+          "team_id": "team-29",
+          "status": "pws_official_roster_poster",
+          "source_url": "https://wstatic-prod-boc.krafton.com/common/news/20260908/noScyQ6A.png"
+        },
+        {
+          "player_id": "player-902",
+          "nickname": "taemin",
+          "team_id": "team-29",
+          "status": "pws_official_roster_poster",
+          "source_url": "https://wstatic-prod-boc.krafton.com/common/news/20260908/noScyQ6A.png"
+        }
+      ],
+      "pws_roster_image_url": "https://wstatic-prod-boc.krafton.com/common/news/20260908/noScyQ6A.png"
+    },
+    {
+      "team_id": "team-35",
+      "region": "KR",
+      "display_name": "T1",
+      "competition": [
+        "PWS Phase 2",
+        "PGC 2026"
+      ],
+      "roster_as_of": "2026-12-05",
+      "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+      "checked_at": "2026-12-05",
+      "verification_status": "pgc_match_player_ids_and_official_profiles",
+      "team_profile_url": "https://pubgesports.com/en/teams/35",
+      "team_announcement_url": "https://pubgesports.com/en/news/11316",
+      "roster_crosscheck_url": "https://wstatic-prod-boc.krafton.com/common/news/20260908/tvWpYhsq.png",
+      "local_asset_path": "logo-35.png",
+      "logo_source_url": "https://wstatic-prod-boc.krafton.com/common/team/20260223/QLQkTtb7/T1.png",
+      "verified_at": "2026-12-05",
+      "players": [
+        {
+          "player_id": "player-560",
+          "nickname": "EEND",
+          "team_id": "team-35",
+          "status": "pgc_match_player_ids_and_official_profiles",
+          "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+          "tournament_nickname": "T1_EEND"
+        },
+        {
+          "player_id": "player-1263",
+          "nickname": "Heather",
+          "team_id": "team-35",
+          "status": "pgc_match_player_ids_and_official_profiles",
+          "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+          "tournament_nickname": "T1_Heather"
+        },
+        {
+          "player_id": "player-244",
+          "nickname": "Rain1ng",
+          "team_id": "team-35",
+          "status": "pgc_match_player_ids_and_official_profiles",
+          "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+          "tournament_nickname": "T1_Rain1ng"
+        },
+        {
+          "player_id": "player-1273",
+          "nickname": "Type",
+          "team_id": "team-35",
+          "status": "pgc_match_player_ids_and_official_profiles",
+          "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+          "tournament_nickname": "T1_Type"
+        }
+      ],
+      "pws_roster_image_url": "https://wstatic-prod-boc.krafton.com/common/news/20260908/tvWpYhsq.png"
+    },
+    {
+      "team_id": "team-246",
+      "region": "KR",
+      "display_name": "Baegopa",
+      "competition": [
+        "PWS Phase 2"
+      ],
+      "roster_as_of": "2026-09-08",
+      "source_url": "https://wstatic-prod-boc.krafton.com/common/news/20260908/tacBtFLw.png",
+      "checked_at": "2026-12-05",
+      "verification_status": "pws_official_roster_poster",
+      "team_profile_url": "https://pubgesports.com/en/teams/246",
+      "team_announcement_url": "https://pubgesports.com/ko/news/11059",
+      "roster_crosscheck_url": "https://wstatic-prod-boc.krafton.com/common/news/20260908/tacBtFLw.png",
+      "local_asset_path": "logo-246.png",
+      "logo_source_url": "https://wstatic-prod-boc.krafton.com/common/team/20260916/9RIKm9qJ/BGP.png",
+      "verified_at": "2026-12-05",
+      "players": [
+        {
+          "player_id": "player-2219",
+          "nickname": "blackwalk",
+          "team_id": "team-246",
+          "status": "pws_official_roster_poster",
+          "source_url": "https://wstatic-prod-boc.krafton.com/common/news/20260908/tacBtFLw.png"
+        },
+        {
+          "player_id": "player-109",
+          "nickname": "Inonix",
+          "team_id": "team-246",
+          "status": "pws_official_roster_poster",
+          "source_url": "https://wstatic-prod-boc.krafton.com/common/news/20260908/tacBtFLw.png"
+        },
+        {
+          "player_id": "player-899",
+          "nickname": "Pio",
+          "team_id": "team-246",
+          "status": "pws_official_roster_poster",
+          "source_url": "https://wstatic-prod-boc.krafton.com/common/news/20260908/tacBtFLw.png"
+        },
+        {
+          "player_id": "player-2686",
+          "nickname": "yugee",
+          "team_id": "team-246",
+          "status": "pws_official_roster_poster",
+          "source_url": "https://wstatic-prod-boc.krafton.com/common/news/20260908/tacBtFLw.png"
+        }
+      ],
+      "pws_roster_image_url": "https://wstatic-prod-boc.krafton.com/common/news/20260908/tacBtFLw.png"
+    },
+    {
+      "team_id": "team-606",
+      "region": "KR",
+      "display_name": "FN Pocheon",
+      "competition": [
+        "PWS Phase 2",
+        "PGC 2026"
+      ],
+      "roster_as_of": "2026-12-05",
+      "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+      "checked_at": "2026-12-05",
+      "verification_status": "pgc_match_player_ids_and_official_profiles",
+      "team_profile_url": "https://pubgesports.com/en/teams/606",
+      "team_announcement_url": "https://pubgesports.com/en/news/11316",
+      "roster_crosscheck_url": "https://wstatic-prod-boc.krafton.com/common/news/20260908/s0fmyqLE.png",
+      "local_asset_path": "logo-606.png",
+      "logo_source_url": "https://wstatic-prod-boc.krafton.com/common/team/20260916/XOmaCodX/FN.png",
+      "verified_at": "2026-12-05",
+      "players": [
+        {
+          "player_id": "player-2069",
+          "nickname": "BreaKers",
+          "team_id": "team-606",
+          "status": "pgc_match_player_ids_and_official_profiles",
+          "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+          "tournament_nickname": "FN_BreaKers"
+        },
+        {
+          "player_id": "player-1274",
+          "nickname": "Hush",
+          "team_id": "team-606",
+          "status": "pgc_match_player_ids_and_official_profiles",
+          "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+          "tournament_nickname": "FN_Hush"
+        },
+        {
+          "player_id": "player-1270",
+          "nickname": "kkachi",
+          "team_id": "team-606",
+          "status": "pgc_match_player_ids_and_official_profiles",
+          "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+          "tournament_nickname": "FN_kkachi"
+        },
+        {
+          "player_id": "player-407",
+          "nickname": "Starlord",
+          "team_id": "team-606",
+          "status": "pgc_match_player_ids_and_official_profiles",
+          "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+          "tournament_nickname": "FN_Starlord"
+        }
+      ],
+      "pws_roster_image_url": "https://wstatic-prod-boc.krafton.com/common/news/20260908/s0fmyqLE.png"
+    },
+    {
+      "team_id": "team-261",
+      "region": "KR",
+      "display_name": "AZLA PENTAGRAM",
+      "competition": [
+        "PWS Phase 2"
+      ],
+      "roster_as_of": "2026-09-08",
+      "source_url": "https://wstatic-prod-boc.krafton.com/common/news/20260908/VchOBGY0.png",
+      "checked_at": "2026-12-05",
+      "verification_status": "pws_official_roster_poster",
+      "team_profile_url": "https://pubgesports.com/en/teams/261",
+      "team_announcement_url": "https://pubgesports.com/ko/news/11059",
+      "roster_crosscheck_url": "https://wstatic-prod-boc.krafton.com/common/news/20260908/VchOBGY0.png",
+      "local_asset_path": "logo-261.png",
+      "logo_source_url": "https://wstatic-prod-boc.krafton.com/entry/player/20240314/JudYAd54.png",
+      "verified_at": "2026-12-05",
+      "players": [
+        {
+          "player_id": "player-2687",
+          "nickname": "Flame",
+          "team_id": "team-261",
+          "status": "pws_official_roster_poster",
+          "source_url": "https://wstatic-prod-boc.krafton.com/common/news/20260908/VchOBGY0.png"
+        },
+        {
+          "player_id": "player-589",
+          "nickname": "HAMMER",
+          "team_id": "team-261",
+          "status": "pws_official_roster_poster",
+          "source_url": "https://wstatic-prod-boc.krafton.com/common/news/20260908/VchOBGY0.png"
+        },
+        {
+          "player_id": "player-1437",
+          "nickname": "Orca",
+          "team_id": "team-261",
+          "status": "pws_official_roster_poster",
+          "source_url": "https://wstatic-prod-boc.krafton.com/common/news/20260908/VchOBGY0.png"
+        },
+        {
+          "player_id": "player-2068",
+          "nickname": "redzone",
+          "team_id": "team-261",
+          "status": "pws_official_roster_poster",
+          "source_url": "https://wstatic-prod-boc.krafton.com/common/news/20260908/VchOBGY0.png"
+        }
+      ],
+      "pws_roster_image_url": "https://wstatic-prod-boc.krafton.com/common/news/20260908/VchOBGY0.png"
+    },
+    {
+      "team_id": "team-398",
+      "region": "KR",
+      "display_name": "Divine",
+      "competition": [
+        "PWS Phase 2",
+        "PGC 2026"
+      ],
+      "roster_as_of": "2026-12-05",
+      "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+      "checked_at": "2026-12-05",
+      "verification_status": "pgc_match_player_ids_and_official_profiles",
+      "team_profile_url": "https://pubgesports.com/en/teams/398",
+      "team_announcement_url": "https://pubgesports.com/en/news/11316",
+      "roster_crosscheck_url": "https://wstatic-prod-boc.krafton.com/common/news/20260908/kj6kgjcN.png",
+      "local_asset_path": "logo-398.png",
+      "logo_source_url": "https://wstatic-prod-boc.krafton.com/common/team/20260916/fQvWX3op/DN.png",
+      "verified_at": "2026-12-05",
+      "players": [
+        {
+          "player_id": "player-1434",
+          "nickname": "Barpo",
+          "team_id": "team-398",
+          "status": "pgc_match_player_ids_and_official_profiles",
+          "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+          "tournament_nickname": "DN_Barpo"
+        },
+        {
+          "player_id": "player-572",
+          "nickname": "Stella",
+          "team_id": "team-398",
+          "status": "pgc_match_player_ids_and_official_profiles",
+          "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+          "tournament_nickname": "DN_Stella"
+        },
+        {
+          "player_id": "player-898",
+          "nickname": "Tosi",
+          "team_id": "team-398",
+          "status": "pgc_match_player_ids_and_official_profiles",
+          "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+          "tournament_nickname": "DN_Tosi"
+        },
+        {
+          "player_id": "player-2082",
+          "nickname": "wonderful",
+          "team_id": "team-398",
+          "status": "pgc_match_player_ids_and_official_profiles",
+          "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+          "tournament_nickname": "DN_wonderful"
+        }
+      ],
+      "pws_roster_image_url": "https://wstatic-prod-boc.krafton.com/common/news/20260908/kj6kgjcN.png"
+    },
+    {
+      "team_id": "team-609",
+      "region": "KR",
+      "display_name": "PHANTOM HEARTS E-SPORTS",
+      "competition": [
+        "PWS Phase 2"
+      ],
+      "roster_as_of": "2026-09-08",
+      "source_url": "https://wstatic-prod-boc.krafton.com/common/news/20260908/qqZyglr2.png",
+      "checked_at": "2026-12-05",
+      "verification_status": "pws_official_roster_poster",
+      "team_profile_url": "https://pubgesports.com/en/teams/609",
+      "team_announcement_url": "https://pubgesports.com/ko/news/11059",
+      "roster_crosscheck_url": "https://wstatic-prod-boc.krafton.com/common/news/20260908/qqZyglr2.png",
+      "local_asset_path": "logo-609.png",
+      "logo_source_url": "https://wstatic-prod-boc.krafton.com/common/team/20250221/l1MzkUT0/phe.png",
+      "verified_at": "2026-12-05",
+      "players": [
+        {
+          "player_id": "player-571",
+          "nickname": "DAEVA",
+          "team_id": "team-609",
+          "status": "pws_official_roster_poster",
+          "source_url": "https://wstatic-prod-boc.krafton.com/common/news/20260908/qqZyglr2.png"
+        },
+        {
+          "player_id": "player-599",
+          "nickname": "GimJun",
+          "team_id": "team-609",
+          "status": "pws_official_roster_poster",
+          "source_url": "https://wstatic-prod-boc.krafton.com/common/news/20260908/qqZyglr2.png"
+        },
+        {
+          "player_id": "player-2683",
+          "nickname": "King",
+          "team_id": "team-609",
+          "status": "pws_official_roster_poster",
+          "source_url": "https://wstatic-prod-boc.krafton.com/common/news/20260908/qqZyglr2.png"
+        },
+        {
+          "player_id": "player-592",
+          "nickname": "ZeniTh",
+          "team_id": "team-609",
+          "status": "pws_official_roster_poster",
+          "source_url": "https://wstatic-prod-boc.krafton.com/common/news/20260908/qqZyglr2.png"
+        }
+      ],
+      "pws_roster_image_url": "https://wstatic-prod-boc.krafton.com/common/news/20260908/qqZyglr2.png",
+      "legacy_names": [
+        "PHANTOM HEARTS_E"
+      ]
+    },
+    {
+      "team_id": "team-789",
+      "region": "KR",
+      "display_name": "DAEJEON GAMEPT",
+      "competition": [
+        "PWS Phase 2"
+      ],
+      "roster_as_of": "2026-09-08",
+      "source_url": "https://wstatic-prod-boc.krafton.com/common/news/20260908/krBBtgt5.png",
+      "checked_at": "2026-12-05",
+      "verification_status": "pws_official_roster_poster",
+      "team_profile_url": "https://pubgesports.com/en/teams/789",
+      "team_announcement_url": "https://pubgesports.com/ko/news/11059",
+      "roster_crosscheck_url": "https://wstatic-prod-boc.krafton.com/common/news/20260908/krBBtgt5.png",
+      "local_asset_path": "logo-789.png",
+      "logo_source_url": "https://wstatic-prod-boc.krafton.com/common/team/20260904/9BKfdCDC/DAEJEON%20GAMEPT.png",
+      "verified_at": "2026-12-05",
+      "players": [
+        {
+          "player_id": "player-2074",
+          "nickname": "fizzy",
+          "team_id": "team-789",
+          "status": "pws_official_roster_poster",
+          "source_url": "https://wstatic-prod-boc.krafton.com/common/news/20260908/krBBtgt5.png"
+        },
+        {
+          "player_id": "player-2685",
+          "nickname": "instinct",
+          "team_id": "team-789",
+          "status": "pws_official_roster_poster",
+          "source_url": "https://wstatic-prod-boc.krafton.com/common/news/20260908/krBBtgt5.png"
+        },
+        {
+          "player_id": "player-1874",
+          "nickname": "PolarBear",
+          "team_id": "team-789",
+          "status": "pws_official_roster_poster",
+          "source_url": "https://wstatic-prod-boc.krafton.com/common/news/20260908/krBBtgt5.png"
+        },
+        {
+          "player_id": "player-2071",
+          "nickname": "Search",
+          "team_id": "team-789",
+          "status": "pws_official_roster_poster",
+          "source_url": "https://wstatic-prod-boc.krafton.com/common/news/20260908/krBBtgt5.png"
+        }
+      ],
+      "pws_roster_image_url": "https://wstatic-prod-boc.krafton.com/common/news/20260908/krBBtgt5.png"
+    },
+    {
+      "team_id": "team-499",
+      "region": "KR",
+      "display_name": "SENTINEL",
+      "competition": [
+        "PWS Phase 2"
+      ],
+      "roster_as_of": "2026-09-08",
+      "source_url": "https://wstatic-prod-boc.krafton.com/common/news/20260908/PUXe8qo0.png",
+      "checked_at": "2026-12-05",
+      "verification_status": "pws_official_roster_poster",
+      "team_profile_url": "https://pubgesports.com/en/teams/499",
+      "team_announcement_url": "https://pubgesports.com/ko/news/11059",
+      "roster_crosscheck_url": "https://wstatic-prod-boc.krafton.com/common/news/20260908/PUXe8qo0.png",
+      "local_asset_path": "logo-499.png",
+      "logo_source_url": "https://wstatic-prod-boc.krafton.com/common/team/20260916/a8Rf3aqg/SEN.png",
+      "verified_at": "2026-12-05",
+      "players": [
+        {
+          "player_id": "player-2372",
+          "nickname": "heyden",
+          "team_id": "team-499",
+          "status": "pws_official_roster_poster",
+          "source_url": "https://wstatic-prod-boc.krafton.com/common/news/20260908/PUXe8qo0.png"
+        },
+        {
+          "player_id": "player-1872",
+          "nickname": "HyukSung",
+          "team_id": "team-499",
+          "status": "pws_official_roster_poster",
+          "source_url": "https://wstatic-prod-boc.krafton.com/common/news/20260908/PUXe8qo0.png"
+        },
+        {
+          "player_id": "player-1863",
+          "nickname": "Rascal",
+          "team_id": "team-499",
+          "status": "pws_official_roster_poster",
+          "source_url": "https://wstatic-prod-boc.krafton.com/common/news/20260908/PUXe8qo0.png"
+        },
+        {
+          "player_id": "player-1422",
+          "nickname": "VenTus",
+          "team_id": "team-499",
+          "status": "pws_official_roster_poster",
+          "source_url": "https://wstatic-prod-boc.krafton.com/common/news/20260908/PUXe8qo0.png"
+        }
+      ],
+      "pws_roster_image_url": "https://wstatic-prod-boc.krafton.com/common/news/20260908/PUXe8qo0.png",
+      "legacy_names": [
+        "Sentinel"
+      ]
+    },
+    {
+      "team_id": "team-501",
+      "region": "KR",
+      "display_name": "SUPERFECT",
+      "competition": [
+        "PWS Phase 2"
+      ],
+      "roster_as_of": "2026-09-08",
+      "source_url": "https://wstatic-prod-boc.krafton.com/common/news/20260908/q2jni3gm.png",
+      "checked_at": "2026-12-05",
+      "verification_status": "pws_official_roster_poster",
+      "team_profile_url": "https://pubgesports.com/en/teams/501",
+      "team_announcement_url": "https://pubgesports.com/ko/news/11059",
+      "roster_crosscheck_url": "https://wstatic-prod-boc.krafton.com/common/news/20260908/q2jni3gm.png",
+      "local_asset_path": "logo-501.png",
+      "logo_source_url": "https://wstatic-prod-boc.krafton.com/common/team/20240920/Wpj6tb5I/spf.png",
+      "verified_at": "2026-12-05",
+      "players": [
+        {
+          "player_id": "player-2618",
+          "nickname": "Acid",
+          "team_id": "team-501",
+          "status": "pws_official_roster_poster",
+          "source_url": "https://wstatic-prod-boc.krafton.com/common/news/20260908/q2jni3gm.png"
+        },
+        {
+          "player_id": "player-2242",
+          "nickname": "Karwn",
+          "team_id": "team-501",
+          "status": "pws_official_roster_poster",
+          "source_url": "https://wstatic-prod-boc.krafton.com/common/news/20260908/q2jni3gm.png"
+        },
+        {
+          "player_id": "player-2688",
+          "nickname": "TheMinos",
+          "team_id": "team-501",
+          "status": "pws_official_roster_poster",
+          "source_url": "https://wstatic-prod-boc.krafton.com/common/news/20260908/q2jni3gm.png"
+        },
+        {
+          "player_id": "player-2689",
+          "nickname": "Todol",
+          "team_id": "team-501",
+          "status": "pws_official_roster_poster",
+          "source_url": "https://wstatic-prod-boc.krafton.com/common/news/20260908/q2jni3gm.png"
+        }
+      ],
+      "pws_roster_image_url": "https://wstatic-prod-boc.krafton.com/common/news/20260908/q2jni3gm.png"
+    },
+    {
+      "team_id": "team-790",
+      "region": "KR",
+      "display_name": "Vex E-Sports",
+      "competition": [
+        "PWS Phase 2"
+      ],
+      "roster_as_of": "2026-09-08",
+      "source_url": "https://wstatic-prod-boc.krafton.com/common/news/20260908/71vFB7zn.png",
+      "checked_at": "2026-12-05",
+      "verification_status": "pws_official_roster_poster",
+      "team_profile_url": "https://pubgesports.com/en/teams/790",
+      "team_announcement_url": "https://pubgesports.com/ko/news/11059",
+      "roster_crosscheck_url": "https://wstatic-prod-boc.krafton.com/common/news/20260908/71vFB7zn.png",
+      "local_asset_path": "logo-790.png",
+      "logo_source_url": "https://wstatic-prod-boc.krafton.com/common/team/20260904/XWrKWuXD/Vex%20E-Sports%20.png",
+      "verified_at": "2026-12-05",
+      "players": [
+        {
+          "player_id": "player-2684",
+          "nickname": "Forward",
+          "team_id": "team-790",
+          "status": "pws_official_roster_poster",
+          "source_url": "https://wstatic-prod-boc.krafton.com/common/news/20260908/71vFB7zn.png"
+        },
+        {
+          "player_id": "player-1868",
+          "nickname": "Lure",
+          "team_id": "team-790",
+          "status": "pws_official_roster_poster",
+          "source_url": "https://wstatic-prod-boc.krafton.com/common/news/20260908/71vFB7zn.png"
+        },
+        {
+          "player_id": "player-1285",
+          "nickname": "Nyeong",
+          "team_id": "team-790",
+          "status": "pws_official_roster_poster",
+          "source_url": "https://wstatic-prod-boc.krafton.com/common/news/20260908/71vFB7zn.png"
+        },
+        {
+          "player_id": "player-590",
+          "nickname": "ROY",
+          "team_id": "team-790",
+          "status": "pws_official_roster_poster",
+          "source_url": "https://wstatic-prod-boc.krafton.com/common/news/20260908/71vFB7zn.png"
+        },
+        {
+          "player_id": "player-1278",
+          "nickname": "Solution",
+          "team_id": "team-790",
+          "status": "pws_official_roster_poster",
+          "source_url": "https://wstatic-prod-boc.krafton.com/common/news/20260908/71vFB7zn.png"
+        }
+      ],
+      "pws_roster_image_url": "https://wstatic-prod-boc.krafton.com/common/news/20260908/71vFB7zn.png"
+    },
+    {
+      "team_id": "team-646",
+      "region": "KR",
+      "display_name": "Geekay Esports",
+      "competition": [
+        "PWS Phase 2",
+        "PGC 2026"
+      ],
+      "roster_as_of": "2026-12-05",
+      "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+      "checked_at": "2026-12-05",
+      "verification_status": "pgc_match_player_ids_and_official_profiles",
+      "team_profile_url": "https://pubgesports.com/en/teams/646",
+      "team_announcement_url": "https://pubgesports.com/en/news/11316",
+      "roster_crosscheck_url": "https://wstatic-prod-boc.krafton.com/common/news/20260908/jeMLjmoT.png",
+      "local_asset_path": "logo-646.png",
+      "logo_source_url": "https://wstatic-prod-boc.krafton.com/entry/player/20250314/uQpCowEd.png",
+      "verified_at": "2026-12-05",
+      "players": [
+        {
+          "player_id": "player-2294",
+          "nickname": "AKaN",
+          "team_id": "team-646",
+          "status": "pgc_match_player_ids_and_official_profiles",
+          "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+          "tournament_nickname": "GK_AKaN"
+        },
+        {
+          "player_id": "player-35",
+          "nickname": "EJ",
+          "team_id": "team-646",
+          "status": "pgc_match_player_ids_and_official_profiles",
+          "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+          "tournament_nickname": "GK_EJ01",
+          "legacy_names": [
+            "EJ01"
+          ]
+        },
+        {
+          "player_id": "player-2293",
+          "nickname": "Parkpro",
+          "team_id": "team-646",
+          "status": "pgc_match_player_ids_and_official_profiles",
+          "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+          "tournament_nickname": "GK_Parkpro"
+        },
+        {
+          "player_id": "player-903",
+          "nickname": "Seongjang",
+          "team_id": "team-646",
+          "status": "pgc_match_player_ids_and_official_profiles",
+          "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+          "tournament_nickname": "GK_Seongjang"
+        }
+      ],
+      "pws_roster_image_url": "https://wstatic-prod-boc.krafton.com/common/news/20260908/jeMLjmoT.png"
+    },
+    {
+      "team_id": "team-4",
+      "region": "INT",
+      "display_name": "Virtus.pro",
+      "competition": [
+        "PGC 2026"
+      ],
+      "roster_as_of": "2026-11-27",
+      "source_url": "https://pubgesports.com/en/teams/4",
+      "checked_at": "2026-12-05",
+      "verification_status": "pgc_profile_and_pre_event_report",
+      "team_profile_url": "https://pubgesports.com/en/teams/4",
+      "team_announcement_url": "https://pubgesports.com/en/news/11316",
+      "roster_crosscheck_url": "https://tips.gg/article/pubg-global-championship-2026-teams-rosters/",
+      "local_asset_path": "logo-4.png",
+      "logo_source_url": "https://wstatic-prod-boc.krafton.com/common/team/20240506/1TbvUQpa/vp.png",
+      "verified_at": "2026-12-05",
+      "players": [
+        {
+          "player_id": "player-123",
+          "nickname": "Beami",
+          "team_id": "team-4",
+          "status": "pgc_profile_and_pre_event_report",
+          "source_url": "https://pubgesports.com/en/teams/4"
+        },
+        {
+          "player_id": "player-408",
+          "nickname": "curexi",
+          "team_id": "team-4",
+          "status": "pgc_profile_and_pre_event_report",
+          "source_url": "https://pubgesports.com/en/teams/4"
+        },
+        {
+          "player_id": "player-717",
+          "nickname": "Lukarux",
+          "team_id": "team-4",
+          "status": "pgc_profile_and_pre_event_report",
+          "source_url": "https://pubgesports.com/en/teams/4"
+        },
+        {
+          "player_id": "player-932",
+          "nickname": "NIXZYEE",
+          "team_id": "team-4",
+          "status": "pgc_profile_and_pre_event_report",
+          "source_url": "https://pubgesports.com/en/teams/4"
+        }
+      ]
+    },
+    {
+      "team_id": "team-24",
+      "region": "INT",
+      "display_name": "17Gaming",
+      "competition": [
+        "PGC 2026"
+      ],
+      "roster_as_of": "2026-11-27",
+      "source_url": "https://pubgesports.com/en/teams/24",
+      "checked_at": "2026-12-05",
+      "verification_status": "pgc_profile_and_pre_event_report",
+      "team_profile_url": "https://pubgesports.com/en/teams/24",
+      "team_announcement_url": "https://pubgesports.com/en/news/11316",
+      "roster_crosscheck_url": "https://tips.gg/article/pubg-global-championship-2026-teams-rosters/",
+      "local_asset_path": "logo-24.png",
+      "logo_source_url": "https://wstatic-prod-boc.krafton.com/entry/player/20240418/4hdPxuri.png",
+      "verified_at": "2026-12-05",
+      "players": [
+        {
+          "player_id": "player-982",
+          "nickname": "Lilghost",
+          "team_id": "team-24",
+          "status": "pgc_profile_and_pre_event_report",
+          "source_url": "https://pubgesports.com/en/teams/24"
+        },
+        {
+          "player_id": "player-1161",
+          "nickname": "tiantianhaovo",
+          "team_id": "team-24",
+          "status": "pgc_profile_and_pre_event_report",
+          "source_url": "https://pubgesports.com/en/teams/24",
+          "legacy_names": [
+            "tiantian"
+          ]
+        },
+        {
+          "player_id": "player-1128",
+          "nickname": "WenBo",
+          "team_id": "team-24",
+          "status": "pgc_profile_and_pre_event_report",
+          "source_url": "https://pubgesports.com/en/teams/24"
+        },
+        {
+          "player_id": "player-905",
+          "nickname": "xwudd",
+          "team_id": "team-24",
+          "status": "pgc_profile_and_pre_event_report",
+          "source_url": "https://pubgesports.com/en/teams/24"
+        }
+      ],
+      "legacy_names": [
+        "17 Gaming"
+      ]
+    },
+    {
+      "team_id": "team-149",
+      "region": "INT",
+      "display_name": "Falcons",
+      "competition": [
+        "PGC 2026"
+      ],
+      "roster_as_of": "2026-11-27",
+      "source_url": "https://pubgesports.com/en/teams/149",
+      "checked_at": "2026-12-05",
+      "verification_status": "pgc_profile_and_pre_event_report",
+      "team_profile_url": "https://pubgesports.com/en/teams/149",
+      "team_announcement_url": "https://pubgesports.com/en/news/11316",
+      "roster_crosscheck_url": "https://tips.gg/article/pubg-global-championship-2026-teams-rosters/",
+      "local_asset_path": "logo-149.png",
+      "logo_source_url": "https://wstatic-prod-boc.krafton.com/entry/player/20240315/SVZvjjdR.png",
+      "verified_at": "2026-12-05",
+      "players": [
+        {
+          "player_id": "player-96",
+          "nickname": "Gustav",
+          "team_id": "team-149",
+          "status": "pgc_profile_and_pre_event_report",
+          "source_url": "https://pubgesports.com/en/teams/149"
+        },
+        {
+          "player_id": "player-665",
+          "nickname": "Kickstart",
+          "team_id": "team-149",
+          "status": "pgc_profile_and_pre_event_report",
+          "source_url": "https://pubgesports.com/en/teams/149"
+        },
+        {
+          "player_id": "player-177",
+          "nickname": "Shrimzy",
+          "team_id": "team-149",
+          "status": "pgc_profile_and_pre_event_report",
+          "source_url": "https://pubgesports.com/en/teams/149"
+        },
+        {
+          "player_id": "player-178",
+          "nickname": "TGLTN",
+          "team_id": "team-149",
+          "status": "pgc_profile_and_pre_event_report",
+          "source_url": "https://pubgesports.com/en/teams/149"
+        }
+      ],
+      "legacy_names": [
+        "Team Falcons"
+      ]
+    },
+    {
+      "team_id": "team-165",
+      "region": "INT",
+      "display_name": "Made in Thailand",
+      "competition": [
+        "PGC 2026"
+      ],
+      "roster_as_of": "2026-11-27",
+      "source_url": "https://pubgesports.com/en/teams/165",
+      "checked_at": "2026-12-05",
+      "verification_status": "pgc_profile_and_pre_event_report",
+      "team_profile_url": "https://pubgesports.com/en/teams/165",
+      "team_announcement_url": "https://pubgesports.com/en/news/11316",
+      "roster_crosscheck_url": "https://tips.gg/article/pubg-global-championship-2026-teams-rosters/",
+      "local_asset_path": "logo-165.png",
+      "logo_source_url": "https://wstatic-prod-boc.krafton.com/entry/player/20231010/WXAZRaE6.png",
+      "verified_at": "2026-12-05",
+      "players": [
+        {
+          "player_id": "player-2151",
+          "nickname": "Baren",
+          "team_id": "team-165",
+          "status": "pgc_profile_and_pre_event_report",
+          "source_url": "https://pubgesports.com/en/teams/165"
+        },
+        {
+          "player_id": "player-467",
+          "nickname": "Jacob",
+          "team_id": "team-165",
+          "status": "pgc_profile_and_pre_event_report",
+          "source_url": "https://pubgesports.com/en/teams/165"
+        },
+        {
+          "player_id": "player-1959",
+          "nickname": "KISS",
+          "team_id": "team-165",
+          "status": "pgc_profile_and_pre_event_report",
+          "source_url": "https://pubgesports.com/en/teams/165"
+        },
+        {
+          "player_id": "player-1309",
+          "nickname": "Scappy",
+          "team_id": "team-165",
+          "status": "pgc_profile_and_pre_event_report",
+          "source_url": "https://pubgesports.com/en/teams/165"
+        }
+      ]
+    },
+    {
+      "team_id": "team-2",
+      "region": "INT",
+      "display_name": "Natus Vincere",
+      "competition": [
+        "PGC 2026"
+      ],
+      "roster_as_of": "2026-11-27",
+      "source_url": "https://pubgesports.com/en/teams/2",
+      "checked_at": "2026-12-05",
+      "verification_status": "pgc_profile_and_pre_event_report",
+      "team_profile_url": "https://pubgesports.com/en/teams/2",
+      "team_announcement_url": "https://pubgesports.com/en/news/11316",
+      "roster_crosscheck_url": "https://tips.gg/article/pubg-global-championship-2026-teams-rosters/",
+      "local_asset_path": "logo-2.png",
+      "logo_source_url": "https://wstatic-prod-boc.krafton.com/entry/player/20240318/LEm4E42C.png",
+      "verified_at": "2026-12-05",
+      "players": [
+        {
+          "player_id": "player-2405",
+          "nickname": "boost1k-",
+          "team_id": "team-2",
+          "status": "pgc_profile_and_pre_event_report",
+          "source_url": "https://pubgesports.com/en/teams/2"
+        },
+        {
+          "player_id": "player-952",
+          "nickname": "Feyerist",
+          "team_id": "team-2",
+          "status": "pgc_profile_and_pre_event_report",
+          "source_url": "https://pubgesports.com/en/teams/2"
+        },
+        {
+          "player_id": "player-1541",
+          "nickname": "Hakatory",
+          "team_id": "team-2",
+          "status": "pgc_profile_and_pre_event_report",
+          "source_url": "https://pubgesports.com/en/teams/2"
+        },
+        {
+          "player_id": "player-978",
+          "nickname": "spyrro",
+          "team_id": "team-2",
+          "status": "pgc_profile_and_pre_event_report",
+          "source_url": "https://pubgesports.com/en/teams/2"
+        }
+      ]
+    },
+    {
+      "team_id": "team-580",
+      "region": "INT",
+      "display_name": "Anyone's Legend",
+      "competition": [
+        "PGC 2026"
+      ],
+      "roster_as_of": "2026-11-27",
+      "source_url": "https://pubgesports.com/en/teams/580",
+      "checked_at": "2026-12-05",
+      "verification_status": "pgc_profile_and_pre_event_report",
+      "team_profile_url": "https://pubgesports.com/en/teams/580",
+      "team_announcement_url": "https://pubgesports.com/en/news/11316",
+      "roster_crosscheck_url": "https://tips.gg/article/pubg-global-championship-2026-teams-rosters/",
+      "local_asset_path": "logo-580.png",
+      "logo_source_url": "https://wstatic-prod-boc.krafton.com/common/team/20260316/nCZGytzj/AL-SQ-LIGHT%201.png",
+      "verified_at": "2026-12-05",
+      "players": [
+        {
+          "player_id": "player-1069",
+          "nickname": "Delwyn",
+          "team_id": "team-580",
+          "status": "pgc_profile_and_pre_event_report",
+          "source_url": "https://pubgesports.com/en/teams/580"
+        },
+        {
+          "player_id": "player-1944",
+          "nickname": "Issac",
+          "team_id": "team-580",
+          "status": "pgc_profile_and_pre_event_report",
+          "source_url": "https://pubgesports.com/en/teams/580"
+        },
+        {
+          "player_id": "player-269",
+          "nickname": "Sololzy",
+          "team_id": "team-580",
+          "status": "pgc_profile_and_pre_event_report",
+          "source_url": "https://pubgesports.com/en/teams/580"
+        },
+        {
+          "player_id": "player-2666",
+          "nickname": "Taikonn",
+          "team_id": "team-580",
+          "status": "pgc_profile_and_pre_event_report",
+          "source_url": "https://pubgesports.com/en/teams/580"
+        }
+      ]
+    },
+    {
+      "team_id": "team-758",
+      "region": "INT",
+      "display_name": "S2G Esports",
+      "competition": [
+        "PGC 2026"
+      ],
+      "roster_as_of": "2026-11-27",
+      "source_url": "https://pubgesports.com/en/teams/758",
+      "checked_at": "2026-12-05",
+      "verification_status": "pgc_profile_and_pre_event_report",
+      "team_profile_url": "https://pubgesports.com/en/teams/758",
+      "team_announcement_url": "https://pubgesports.com/en/news/11316",
+      "roster_crosscheck_url": "https://tips.gg/article/pubg-global-championship-2026-teams-rosters/",
+      "local_asset_path": "logo-758.png",
+      "logo_source_url": "https://wstatic-prod-boc.krafton.com/common/team/20260223/zOLASeag/S2G.png",
+      "verified_at": "2026-12-05",
+      "players": [
+        {
+          "player_id": "player-705",
+          "nickname": "odunmavisi",
+          "team_id": "team-758",
+          "status": "pgc_profile_and_pre_event_report",
+          "source_url": "https://pubgesports.com/en/teams/758"
+        },
+        {
+          "player_id": "player-685",
+          "nickname": "Quetpa",
+          "team_id": "team-758",
+          "status": "pgc_profile_and_pre_event_report",
+          "source_url": "https://pubgesports.com/en/teams/758"
+        },
+        {
+          "player_id": "player-1400",
+          "nickname": "Shilla",
+          "team_id": "team-758",
+          "status": "pgc_profile_and_pre_event_report",
+          "source_url": "https://pubgesports.com/en/teams/758"
+        },
+        {
+          "player_id": "player-706",
+          "nickname": "TheMad",
+          "team_id": "team-758",
+          "status": "pgc_profile_and_pre_event_report",
+          "source_url": "https://pubgesports.com/en/teams/758"
+        }
+      ]
+    },
+    {
+      "team_id": "team-235",
+      "region": "INT",
+      "display_name": "eArena",
+      "competition": [
+        "PGC 2026"
+      ],
+      "roster_as_of": "2026-12-05",
+      "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+      "checked_at": "2026-12-05",
+      "verification_status": "pgc_match_player_ids_and_official_profiles",
+      "team_profile_url": "https://pubgesports.com/en/teams/235",
+      "team_announcement_url": "https://pubgesports.com/en/news/11316",
+      "roster_crosscheck_url": "https://tips.gg/article/pubg-global-championship-2026-teams-rosters/",
+      "local_asset_path": "logo-235.png",
+      "logo_source_url": "https://wstatic-prod-boc.krafton.com/entry/player/20240322/AMNrIpof.png",
+      "verified_at": "2026-12-05",
+      "players": [
+        {
+          "player_id": "player-817",
+          "nickname": "Lericz",
+          "team_id": "team-235",
+          "status": "pgc_match_player_ids_and_official_profiles",
+          "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+          "tournament_nickname": "EA_Lericz"
+        },
+        {
+          "player_id": "player-57",
+          "nickname": "Nourinz",
+          "team_id": "team-235",
+          "status": "pgc_match_player_ids_and_official_profiles",
+          "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+          "tournament_nickname": "EA_Nourinz"
+        },
+        {
+          "player_id": "player-1062",
+          "nickname": "OHPONDZ",
+          "team_id": "team-235",
+          "status": "pgc_match_player_ids_and_official_profiles",
+          "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+          "tournament_nickname": "EA_OHPONDZ"
+        },
+        {
+          "player_id": "player-631",
+          "nickname": "Pathompong",
+          "team_id": "team-235",
+          "status": "pgc_match_player_ids_and_official_profiles",
+          "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+          "tournament_nickname": "EA_Pathompong"
+        }
+      ]
+    },
+    {
+      "team_id": "team-58",
+      "region": "INT",
+      "display_name": "Team Liquid",
+      "competition": [
+        "PGC 2026"
+      ],
+      "roster_as_of": "2026-12-05",
+      "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+      "checked_at": "2026-12-05",
+      "verification_status": "pgc_match_player_ids_and_official_profiles",
+      "team_profile_url": "https://pubgesports.com/en/teams/58",
+      "team_announcement_url": "https://pubgesports.com/en/news/11316",
+      "roster_crosscheck_url": "https://tips.gg/article/pubg-global-championship-2026-teams-rosters/",
+      "local_asset_path": "logo-58.png",
+      "logo_source_url": "https://wstatic-prod-boc.krafton.com/entry/player/20250314/1CQsMdaH.png",
+      "verified_at": "2026-12-05",
+      "players": [
+        {
+          "player_id": "player-1243",
+          "nickname": "CowBoi",
+          "team_id": "team-58",
+          "status": "pgc_match_player_ids_and_official_profiles",
+          "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+          "tournament_nickname": "TL_CowBoi"
+        },
+        {
+          "player_id": "player-2018",
+          "nickname": "diyy",
+          "team_id": "team-58",
+          "status": "pgc_match_player_ids_and_official_profiles",
+          "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+          "tournament_nickname": "TL_diyy"
+        },
+        {
+          "player_id": "player-855",
+          "nickname": "luke12",
+          "team_id": "team-58",
+          "status": "pgc_match_player_ids_and_official_profiles",
+          "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+          "tournament_nickname": "TL_luke12"
+        },
+        {
+          "player_id": "player-857",
+          "nickname": "PurdyKurty",
+          "team_id": "team-58",
+          "status": "pgc_match_player_ids_and_official_profiles",
+          "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+          "tournament_nickname": "TL_PurdyKurty"
+        }
+      ]
+    },
+    {
+      "team_id": "team-14",
+      "region": "INT",
+      "display_name": "Four Angry Men",
+      "competition": [
+        "PGC 2026"
+      ],
+      "roster_as_of": "2026-12-05",
+      "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+      "checked_at": "2026-12-05",
+      "verification_status": "pgc_match_player_ids_and_official_profiles",
+      "team_profile_url": "https://pubgesports.com/en/teams/14",
+      "team_announcement_url": "https://pubgesports.com/en/news/11316",
+      "roster_crosscheck_url": "https://tips.gg/article/pubg-global-championship-2026-teams-rosters/",
+      "local_asset_path": "logo-14.png",
+      "logo_source_url": "https://wstatic-prod-boc.krafton.com/entry/player/20240418/vll3G4ZY.png",
+      "verified_at": "2026-12-05",
+      "players": [
+        {
+          "player_id": "player-412",
+          "nickname": "HSmm",
+          "team_id": "team-14",
+          "status": "pgc_match_player_ids_and_official_profiles",
+          "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+          "tournament_nickname": "4AM_HSmm"
+        },
+        {
+          "player_id": "player-819",
+          "nickname": "Shen",
+          "team_id": "team-14",
+          "status": "pgc_match_player_ids_and_official_profiles",
+          "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+          "tournament_nickname": "4AM_Shen"
+        },
+        {
+          "player_id": "player-1104",
+          "nickname": "SpaceMan",
+          "team_id": "team-14",
+          "status": "pgc_match_player_ids_and_official_profiles",
+          "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+          "tournament_nickname": "4AM_SpaceMan"
+        },
+        {
+          "player_id": "player-1969",
+          "nickname": "WINDah",
+          "team_id": "team-14",
+          "status": "pgc_match_player_ids_and_official_profiles",
+          "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+          "tournament_nickname": "4AM_WINDah"
+        }
+      ]
+    },
+    {
+      "team_id": "team-826",
+      "region": "INT",
+      "display_name": "09",
+      "competition": [
+        "PGC 2026"
+      ],
+      "roster_as_of": "2026-12-05",
+      "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+      "checked_at": "2026-12-05",
+      "verification_status": "pgc_match_player_ids_and_official_profiles",
+      "team_profile_url": "https://pubgesports.com/en/teams/826",
+      "team_announcement_url": "https://pubgesports.com/en/news/11316",
+      "roster_crosscheck_url": "https://tips.gg/article/pubg-global-championship-2026-teams-rosters/",
+      "local_asset_path": "logo-826.png",
+      "logo_source_url": "https://wstatic-prod-boc.krafton.com/common/team/20261015/m4C4GVFx/logo_09_480x480.png",
+      "verified_at": "2026-12-05",
+      "players": [
+        {
+          "player_id": "player-1378",
+          "nickname": "DIFX",
+          "team_id": "team-826",
+          "status": "pgc_match_player_ids_and_official_profiles",
+          "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+          "tournament_nickname": "09_DIFX"
+        },
+        {
+          "player_id": "player-918",
+          "nickname": "Mellman",
+          "team_id": "team-826",
+          "status": "pgc_match_player_ids_and_official_profiles",
+          "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+          "tournament_nickname": "09_Mellman"
+        },
+        {
+          "player_id": "player-961",
+          "nickname": "SoseD",
+          "team_id": "team-826",
+          "status": "pgc_match_player_ids_and_official_profiles",
+          "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+          "tournament_nickname": "09_SoseD"
+        },
+        {
+          "player_id": "player-2215",
+          "nickname": "Staed",
+          "team_id": "team-826",
+          "status": "pgc_match_player_ids_and_official_profiles",
+          "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+          "tournament_nickname": "09_staed",
+          "legacy_names": [
+            "staed"
+          ]
+        }
+      ],
+      "logo_backdrop": "dark"
+    },
+    {
+      "team_id": "team-200",
+      "region": "INT",
+      "display_name": "Alter Ego Esports",
+      "competition": [
+        "PGC 2026"
+      ],
+      "roster_as_of": "2026-12-05",
+      "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+      "checked_at": "2026-12-05",
+      "verification_status": "pgc_match_player_ids_and_official_profiles",
+      "team_profile_url": "https://pubgesports.com/en/teams/200",
+      "team_announcement_url": "https://pubgesports.com/en/news/11316",
+      "roster_crosscheck_url": "https://tips.gg/article/pubg-global-championship-2026-teams-rosters/",
+      "local_asset_path": "logo-200.png",
+      "logo_source_url": "https://wstatic-prod-boc.krafton.com/esports-legacy/upload/T_GAME_TEAM/20220412/c091933f36a2e74c_202204121216386491.png",
+      "verified_at": "2026-12-05",
+      "players": [
+        {
+          "player_id": "player-205",
+          "nickname": "C1moyQIWA",
+          "team_id": "team-200",
+          "status": "pgc_match_player_ids_and_official_profiles",
+          "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+          "tournament_nickname": "AE_C1moyQIWA"
+        },
+        {
+          "player_id": "player-81",
+          "nickname": "ChibirittWHL",
+          "team_id": "team-200",
+          "status": "pgc_match_player_ids_and_official_profiles",
+          "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+          "tournament_nickname": "AE_ChibirittWHL",
+          "legacy_names": [
+            "Chibiritt"
+          ]
+        },
+        {
+          "player_id": "player-2330",
+          "nickname": "KUNY1TT",
+          "team_id": "team-200",
+          "status": "pgc_match_player_ids_and_official_profiles",
+          "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+          "tournament_nickname": "AE_KUNY1TT"
+        },
+        {
+          "player_id": "player-824",
+          "nickname": "tRycKK",
+          "team_id": "team-200",
+          "status": "pgc_match_player_ids_and_official_profiles",
+          "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+          "tournament_nickname": "AE_tRycKK",
+          "legacy_names": [
+            "tRycK"
+          ]
+        }
+      ],
+      "legacy_names": [
+        "Alter Ego"
+      ]
+    },
+    {
+      "team_id": "team-7",
+      "region": "INT",
+      "display_name": "Buriram United Esports",
+      "competition": [
+        "PGC 2026"
+      ],
+      "roster_as_of": "2026-12-05",
+      "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+      "checked_at": "2026-12-05",
+      "verification_status": "pgc_match_player_ids_and_official_profiles",
+      "team_profile_url": "https://pubgesports.com/en/teams/7",
+      "team_announcement_url": "https://pubgesports.com/en/news/11316",
+      "roster_crosscheck_url": "https://tips.gg/article/pubg-global-championship-2026-teams-rosters/",
+      "local_asset_path": "logo-7.png",
+      "logo_source_url": "https://wstatic-prod-boc.krafton.com/common/team/20260928/HNXwB6Uz/BRU.png",
+      "verified_at": "2026-12-05",
+      "players": [
+        {
+          "player_id": "player-1065",
+          "nickname": "Hatsawat",
+          "team_id": "team-7",
+          "status": "pgc_match_player_ids_and_official_profiles",
+          "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+          "tournament_nickname": "BRU_Hatsawat"
+        },
+        {
+          "player_id": "player-1611",
+          "nickname": "Kannn",
+          "team_id": "team-7",
+          "status": "pgc_match_player_ids_and_official_profiles",
+          "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+          "tournament_nickname": "BRU_Kannn"
+        },
+        {
+          "player_id": "player-46",
+          "nickname": "Noardra",
+          "team_id": "team-7",
+          "status": "pgc_match_player_ids_and_official_profiles",
+          "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+          "tournament_nickname": "BRU_Noardra"
+        },
+        {
+          "player_id": "player-1300",
+          "nickname": "RiwZ",
+          "team_id": "team-7",
+          "status": "pgc_match_player_ids_and_official_profiles",
+          "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+          "tournament_nickname": "BRU_RiwZ"
+        }
+      ],
+      "legacy_names": [
+        "Buriram United"
+      ]
+    },
+    {
+      "team_id": "team-381",
+      "region": "INT",
+      "display_name": "RELUCTANT SQUAD",
+      "competition": [
+        "PGC 2026"
+      ],
+      "roster_as_of": "2026-12-05",
+      "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+      "checked_at": "2026-12-05",
+      "verification_status": "pgc_match_player_ids_and_official_profiles",
+      "team_profile_url": "https://pubgesports.com/en/teams/381",
+      "team_announcement_url": "https://pubgesports.com/en/news/11316",
+      "roster_crosscheck_url": "https://tips.gg/article/pubg-global-championship-2026-teams-rosters/",
+      "local_asset_path": "logo-381.png",
+      "logo_source_url": "https://wstatic-prod-boc.krafton.com/common/team/20261112/FKieJEoA/RS.png",
+      "verified_at": "2026-12-05",
+      "players": [
+        {
+          "player_id": "player-651",
+          "nickname": "DuCkHjeUz",
+          "team_id": "team-381",
+          "status": "pgc_match_player_ids_and_official_profiles",
+          "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+          "tournament_nickname": "RS_DuCkHjeUz"
+        },
+        {
+          "player_id": "player-1649",
+          "nickname": "Hoangf",
+          "team_id": "team-381",
+          "status": "pgc_match_player_ids_and_official_profiles",
+          "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+          "tournament_nickname": "RS_Hoangf"
+        },
+        {
+          "player_id": "player-1651",
+          "nickname": "JUND",
+          "team_id": "team-381",
+          "status": "pgc_match_player_ids_and_official_profiles",
+          "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+          "tournament_nickname": "RS_JUND"
+        },
+        {
+          "player_id": "player-2138",
+          "nickname": "TND",
+          "team_id": "team-381",
+          "status": "pgc_match_player_ids_and_official_profiles",
+          "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+          "tournament_nickname": "RS_TND"
+        }
+      ]
+    },
+    {
+      "team_id": "team-257",
+      "region": "INT",
+      "display_name": "Twisted Minds",
+      "competition": [
+        "PGC 2026"
+      ],
+      "roster_as_of": "2026-12-05",
+      "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+      "checked_at": "2026-12-05",
+      "verification_status": "pgc_match_player_ids_and_official_profiles",
+      "team_profile_url": "https://pubgesports.com/en/teams/257",
+      "team_announcement_url": "https://pubgesports.com/en/news/11316",
+      "roster_crosscheck_url": "https://tips.gg/article/pubg-global-championship-2026-teams-rosters/",
+      "local_asset_path": "logo-257.png",
+      "logo_source_url": "https://wstatic-prod-boc.krafton.com/common/team/20251023/igT8VOdr/twis.png",
+      "verified_at": "2026-12-05",
+      "players": [
+        {
+          "player_id": "player-975",
+          "nickname": "BatulinS",
+          "team_id": "team-257",
+          "status": "pgc_match_player_ids_and_official_profiles",
+          "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+          "tournament_nickname": "TWIS_BatulinS"
+        },
+        {
+          "player_id": "player-976",
+          "nickname": "Lu",
+          "team_id": "team-257",
+          "status": "pgc_match_player_ids_and_official_profiles",
+          "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+          "tournament_nickname": "TWIS_Lu"
+        },
+        {
+          "player_id": "player-977",
+          "nickname": "Perfect1ks",
+          "team_id": "team-257",
+          "status": "pgc_match_player_ids_and_official_profiles",
+          "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+          "tournament_nickname": "TWIS_Perfect1ks"
+        },
+        {
+          "player_id": "player-154",
+          "nickname": "xmpl",
+          "team_id": "team-257",
+          "status": "pgc_match_player_ids_and_official_profiles",
+          "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+          "tournament_nickname": "TWIS_xmpl"
+        }
+      ]
+    },
+    {
+      "team_id": "team-788",
+      "region": "INT",
+      "display_name": "Godlike",
+      "competition": [
+        "PGC 2026"
+      ],
+      "roster_as_of": "2026-12-05",
+      "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+      "checked_at": "2026-12-05",
+      "verification_status": "pgc_match_player_ids_and_official_profiles",
+      "team_profile_url": "https://pubgesports.com/en/teams/788",
+      "team_announcement_url": "https://pubgesports.com/en/news/11316",
+      "roster_crosscheck_url": "https://tips.gg/article/pubg-global-championship-2026-teams-rosters/",
+      "local_asset_path": "logo-788.png",
+      "logo_source_url": "https://wstatic-prod-boc.krafton.com/common/team/20260804/4a3E0F1M/Frame%206399.png",
+      "verified_at": "2026-12-05",
+      "players": [
+        {
+          "player_id": "player-2200",
+          "nickname": "fana",
+          "team_id": "team-788",
+          "status": "pgc_match_player_ids_and_official_profiles",
+          "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+          "tournament_nickname": "GodL_fana"
+        },
+        {
+          "player_id": "player-672",
+          "nickname": "Haven",
+          "team_id": "team-788",
+          "status": "pgc_match_player_ids_and_official_profiles",
+          "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+          "tournament_nickname": "GodL_Haven"
+        },
+        {
+          "player_id": "player-869",
+          "nickname": "lfp1",
+          "team_id": "team-788",
+          "status": "pgc_match_player_ids_and_official_profiles",
+          "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+          "tournament_nickname": "GodL_lfp1"
+        },
+        {
+          "player_id": "player-2188",
+          "nickname": "Tny7",
+          "team_id": "team-788",
+          "status": "pgc_match_player_ids_and_official_profiles",
+          "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+          "tournament_nickname": "GodL_Tny7"
+        }
+      ]
+    },
+    {
+      "team_id": "team-804",
+      "region": "INT",
+      "display_name": "Circle Nine",
+      "competition": [
+        "PGC 2026"
+      ],
+      "roster_as_of": "2026-12-05",
+      "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+      "checked_at": "2026-12-05",
+      "verification_status": "pgc_match_player_ids_and_official_profiles",
+      "team_profile_url": "https://pubgesports.com/en/teams/804",
+      "team_announcement_url": "https://pubgesports.com/en/news/11316",
+      "roster_crosscheck_url": "https://tips.gg/article/pubg-global-championship-2026-teams-rosters/",
+      "local_asset_path": "logo-804.png",
+      "logo_source_url": "https://wstatic-prod-boc.krafton.com/common/team/20260914/pvNqaHFP/C9.png",
+      "verified_at": "2026-12-05",
+      "players": [
+        {
+          "player_id": "player-889",
+          "nickname": "bielmtcalmo",
+          "team_id": "team-804",
+          "status": "pgc_match_player_ids_and_official_profiles",
+          "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+          "tournament_nickname": "C9_bielmtcalmo"
+        },
+        {
+          "player_id": "player-432",
+          "nickname": "Dr4FTk1NG",
+          "team_id": "team-804",
+          "status": "pgc_match_player_ids_and_official_profiles",
+          "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+          "tournament_nickname": "C9_Dr4FTk1NG"
+        },
+        {
+          "player_id": "player-878",
+          "nickname": "possa",
+          "team_id": "team-804",
+          "status": "pgc_match_player_ids_and_official_profiles",
+          "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+          "tournament_nickname": "C9_possa"
+        },
+        {
+          "player_id": "player-891",
+          "nickname": "zkrakeN",
+          "team_id": "team-804",
+          "status": "pgc_match_player_ids_and_official_profiles",
+          "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+          "tournament_nickname": "C9_zkrakeN"
+        }
+      ]
+    },
+    {
+      "team_id": "team-754",
+      "region": "INT",
+      "display_name": "Copenhagen Wolves",
+      "competition": [
+        "PGC 2026"
+      ],
+      "roster_as_of": "2026-12-05",
+      "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+      "checked_at": "2026-12-05",
+      "verification_status": "pgc_match_player_ids_and_official_profiles",
+      "team_profile_url": "https://pubgesports.com/en/teams/754",
+      "team_announcement_url": "https://pubgesports.com/en/news/11316",
+      "roster_crosscheck_url": "https://tips.gg/article/pubg-global-championship-2026-teams-rosters/",
+      "local_asset_path": "logo-754.png",
+      "logo_source_url": "https://wstatic-prod-boc.krafton.com/common/team/20251106/qY14ukv9/copenhagen.png",
+      "verified_at": "2026-12-05",
+      "players": [
+        {
+          "player_id": "player-664",
+          "nickname": "Fludd",
+          "team_id": "team-754",
+          "status": "pgc_match_player_ids_and_official_profiles",
+          "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+          "tournament_nickname": "WOLF_Fludd"
+        },
+        {
+          "player_id": "player-175",
+          "nickname": "hwinn",
+          "team_id": "team-754",
+          "status": "pgc_match_player_ids_and_official_profiles",
+          "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+          "tournament_nickname": "WOLF_hwinn"
+        },
+        {
+          "player_id": "player-667",
+          "nickname": "Snakers",
+          "team_id": "team-754",
+          "status": "pgc_match_player_ids_and_official_profiles",
+          "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+          "tournament_nickname": "WOLF_Snakers"
+        },
+        {
+          "player_id": "player-463",
+          "nickname": "Vox",
+          "team_id": "team-754",
+          "status": "pgc_match_player_ids_and_official_profiles",
+          "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+          "tournament_nickname": "WOLF_Vox"
+        }
+      ]
+    },
+    {
+      "team_id": "team-28",
+      "region": "INT",
+      "display_name": "Petrichor Road",
+      "competition": [
+        "PGC 2026"
+      ],
+      "roster_as_of": "2026-12-05",
+      "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+      "checked_at": "2026-12-05",
+      "verification_status": "pgc_match_player_ids_and_official_profiles",
+      "team_profile_url": "https://pubgesports.com/en/teams/28",
+      "team_announcement_url": "https://pubgesports.com/en/news/11316",
+      "roster_crosscheck_url": "https://tips.gg/article/pubg-global-championship-2026-teams-rosters/",
+      "local_asset_path": "logo-28.png",
+      "logo_source_url": "https://wstatic-prod-boc.krafton.com/common/team/20250312/LW6pA9KX/pero.png",
+      "verified_at": "2026-12-05",
+      "players": [
+        {
+          "player_id": "player-1167",
+          "nickname": "04NB",
+          "team_id": "team-28",
+          "status": "pgc_match_player_ids_and_official_profiles",
+          "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+          "tournament_nickname": "PeRo_04NB"
+        },
+        {
+          "player_id": "player-694",
+          "nickname": "Cui71",
+          "team_id": "team-28",
+          "status": "pgc_match_player_ids_and_official_profiles",
+          "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+          "tournament_nickname": "PeRo_Cui71"
+        },
+        {
+          "player_id": "player-1468",
+          "nickname": "i26v6",
+          "team_id": "team-28",
+          "status": "pgc_match_player_ids_and_official_profiles",
+          "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+          "tournament_nickname": "PeRo_i26v6"
+        },
+        {
+          "player_id": "player-409",
+          "nickname": "Mming",
+          "team_id": "team-28",
+          "status": "pgc_match_player_ids_and_official_profiles",
+          "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+          "tournament_nickname": "PeRo_MMing",
+          "legacy_names": [
+            "MMing"
+          ]
+        }
+      ]
+    },
+    {
+      "team_id": "team-682",
+      "region": "INT",
+      "display_name": "Edward Gaming",
+      "competition": [
+        "PGC 2026"
+      ],
+      "roster_as_of": "2026-12-05",
+      "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+      "checked_at": "2026-12-05",
+      "verification_status": "pgc_match_player_ids_and_official_profiles",
+      "team_profile_url": "https://pubgesports.com/en/teams/682",
+      "team_announcement_url": "https://pubgesports.com/en/news/11316",
+      "roster_crosscheck_url": "https://tips.gg/article/pubg-global-championship-2026-teams-rosters/",
+      "local_asset_path": "logo-682.png",
+      "logo_source_url": "https://wstatic-prod-boc.krafton.com/entry/player/20250612/RFCKyyQX.png",
+      "verified_at": "2026-12-05",
+      "players": [
+        {
+          "player_id": "player-795",
+          "nickname": "Axidd",
+          "team_id": "team-682",
+          "status": "pgc_match_player_ids_and_official_profiles",
+          "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+          "tournament_nickname": "EDG_Axidd"
+        },
+        {
+          "player_id": "player-2993",
+          "nickname": "GuoTvT",
+          "team_id": "team-682",
+          "status": "pgc_match_player_ids_and_official_profiles",
+          "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+          "tournament_nickname": "EDG_GuoTvT"
+        },
+        {
+          "player_id": "player-1158",
+          "nickname": "Hhuixx7",
+          "team_id": "team-682",
+          "status": "pgc_match_player_ids_and_official_profiles",
+          "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+          "tournament_nickname": "EDG_Hhuixx7"
+        },
+        {
+          "player_id": "player-1989",
+          "nickname": "Solo9",
+          "team_id": "team-682",
+          "status": "pgc_match_player_ids_and_official_profiles",
+          "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+          "tournament_nickname": "EDG_Solo9"
+        }
+      ]
+    },
+    {
+      "team_id": "team-681",
+      "region": "INT",
+      "display_name": "JD Gaming",
+      "competition": [
+        "PGC 2026"
+      ],
+      "roster_as_of": "2026-12-05",
+      "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+      "checked_at": "2026-12-05",
+      "verification_status": "pgc_match_player_ids_and_official_profiles",
+      "team_profile_url": "https://pubgesports.com/en/teams/681",
+      "team_announcement_url": "https://pubgesports.com/en/news/11316",
+      "roster_crosscheck_url": "https://tips.gg/article/pubg-global-championship-2026-teams-rosters/",
+      "local_asset_path": "logo-681.png",
+      "logo_source_url": "https://wstatic-prod-boc.krafton.com/common/team/20260316/oAuVqbYY/JDG-SQ-LIGHT%201.png",
+      "verified_at": "2026-12-05",
+      "players": [
+        {
+          "player_id": "player-1107",
+          "nickname": "Cold119",
+          "team_id": "team-681",
+          "status": "pgc_match_player_ids_and_official_profiles",
+          "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+          "tournament_nickname": "JDG_Cold119"
+        },
+        {
+          "player_id": "player-1132",
+          "nickname": "Dec12th",
+          "team_id": "team-681",
+          "status": "pgc_match_player_ids_and_official_profiles",
+          "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+          "tournament_nickname": "JDG_Dec12th"
+        },
+        {
+          "player_id": "player-2458",
+          "nickname": "nanss",
+          "team_id": "team-681",
+          "status": "pgc_match_player_ids_and_official_profiles",
+          "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+          "tournament_nickname": "JDG_nanss"
+        },
+        {
+          "player_id": "player-1444",
+          "nickname": "SuZe",
+          "team_id": "team-681",
+          "status": "pgc_match_player_ids_and_official_profiles",
+          "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+          "tournament_nickname": "JDG_SuZe"
+        }
+      ]
+    },
+    {
+      "team_id": "team-248",
+      "region": "INT",
+      "display_name": "Acend",
+      "competition": [
+        "PGC 2026"
+      ],
+      "roster_as_of": "2026-12-05",
+      "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+      "checked_at": "2026-12-05",
+      "verification_status": "pgc_match_player_ids_and_official_profiles",
+      "team_profile_url": "https://pubgesports.com/en/teams/248",
+      "team_announcement_url": "https://pubgesports.com/en/news/11316",
+      "roster_crosscheck_url": "https://tips.gg/article/pubg-global-championship-2026-teams-rosters/",
+      "local_asset_path": "logo-248.png",
+      "logo_source_url": "https://wstatic-prod-boc.krafton.com/common/team/20260918/rDZpl3ds/ACEND.png",
+      "verified_at": "2026-12-05",
+      "players": [
+        {
+          "player_id": "player-920",
+          "nickname": "ItzzChrizZ",
+          "team_id": "team-248",
+          "status": "pgc_match_player_ids_and_official_profiles",
+          "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+          "tournament_nickname": "ACE_ItzzChrizZ",
+          "legacy_names": [
+            "Itzz_ChrizZ"
+          ]
+        },
+        {
+          "player_id": "player-915",
+          "nickname": "jeemzz",
+          "team_id": "team-248",
+          "status": "pgc_match_player_ids_and_official_profiles",
+          "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+          "tournament_nickname": "ACE_Jeemzz"
+        },
+        {
+          "player_id": "player-1939",
+          "nickname": "Ketter",
+          "team_id": "team-248",
+          "status": "pgc_match_player_ids_and_official_profiles",
+          "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+          "tournament_nickname": "ACE_Ketter"
+        },
+        {
+          "player_id": "player-922",
+          "nickname": "KILYAKAi",
+          "team_id": "team-248",
+          "status": "pgc_match_player_ids_and_official_profiles",
+          "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+          "tournament_nickname": "ACE_KILYAKAi"
+        }
+      ],
+      "logo_backdrop": "dark"
+    },
+    {
+      "team_id": "team-759",
+      "region": "INT",
+      "display_name": "Team Vitality",
+      "competition": [
+        "PGC 2026"
+      ],
+      "roster_as_of": "2026-12-05",
+      "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+      "checked_at": "2026-12-05",
+      "verification_status": "pgc_match_player_ids_and_official_profiles",
+      "team_profile_url": "https://pubgesports.com/en/teams/759",
+      "team_announcement_url": "https://pubgesports.com/en/news/11316",
+      "roster_crosscheck_url": "https://tips.gg/article/pubg-global-championship-2026-teams-rosters/",
+      "local_asset_path": "logo-759.png",
+      "logo_source_url": "https://wstatic-prod-boc.krafton.com/common/team/20260223/ABF61rZS/Team%20Vitality.png",
+      "verified_at": "2026-12-05",
+      "players": [
+        {
+          "player_id": "player-935",
+          "nickname": "Gedrox",
+          "team_id": "team-759",
+          "status": "pgc_match_player_ids_and_official_profiles",
+          "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+          "tournament_nickname": "VIT_Gedrox"
+        },
+        {
+          "player_id": "player-861",
+          "nickname": "hallomybad",
+          "team_id": "team-759",
+          "status": "pgc_match_player_ids_and_official_profiles",
+          "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+          "tournament_nickname": "VIT_hallomybad"
+        },
+        {
+          "player_id": "player-1540",
+          "nickname": "Lev4nte",
+          "team_id": "team-759",
+          "status": "pgc_match_player_ids_and_official_profiles",
+          "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+          "tournament_nickname": "VIT_Lev4nte"
+        },
+        {
+          "player_id": "player-1012",
+          "nickname": "QWZYYY",
+          "team_id": "team-759",
+          "status": "pgc_match_player_ids_and_official_profiles",
+          "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+          "tournament_nickname": "VIT_QWZYYY"
+        }
+      ],
+      "logo_backdrop": "dark"
+    },
+    {
+      "team_id": "team-752",
+      "region": "INT",
+      "display_name": "Shadow Esports",
+      "competition": [
+        "PGC 2026"
+      ],
+      "roster_as_of": "2026-12-05",
+      "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+      "checked_at": "2026-12-05",
+      "verification_status": "pgc_match_player_ids_and_official_profiles",
+      "team_profile_url": "https://pubgesports.com/en/teams/752",
+      "team_announcement_url": "https://pubgesports.com/en/news/11316",
+      "roster_crosscheck_url": "https://tips.gg/article/pubg-global-championship-2026-teams-rosters/",
+      "local_asset_path": "logo-752.png",
+      "logo_source_url": "https://wstatic-prod-boc.krafton.com/entry/player/20250917/2PHmqyrj.png",
+      "verified_at": "2026-12-05",
+      "players": [
+        {
+          "player_id": "player-82",
+          "nickname": "Hanzyy",
+          "team_id": "team-752",
+          "status": "pgc_match_player_ids_and_official_profiles",
+          "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+          "tournament_nickname": "SE_Hanzyy"
+        },
+        {
+          "player_id": "player-1021",
+          "nickname": "Jekzy",
+          "team_id": "team-752",
+          "status": "pgc_match_player_ids_and_official_profiles",
+          "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+          "tournament_nickname": "SE_Jekzy"
+        },
+        {
+          "player_id": "player-1022",
+          "nickname": "Kamalz",
+          "team_id": "team-752",
+          "status": "pgc_match_player_ids_and_official_profiles",
+          "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+          "tournament_nickname": "SE_Kamalz"
+        },
+        {
+          "player_id": "player-2331",
+          "nickname": "Setsunaa",
+          "team_id": "team-752",
+          "status": "pgc_match_player_ids_and_official_profiles",
+          "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+          "tournament_nickname": "SE_Setsunaa"
+        }
+      ]
+    },
+    {
+      "team_id": "team-41",
+      "region": "INT",
+      "display_name": "Sharper Esports",
+      "competition": [
+        "PGC 2026"
+      ],
+      "roster_as_of": "2026-12-05",
+      "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+      "checked_at": "2026-12-05",
+      "verification_status": "pgc_match_player_ids_and_official_profiles",
+      "team_profile_url": "https://pubgesports.com/en/teams/41",
+      "team_announcement_url": "https://pubgesports.com/en/news/11316",
+      "roster_crosscheck_url": "https://tips.gg/article/pubg-global-championship-2026-teams-rosters/",
+      "local_asset_path": "logo-41.png",
+      "logo_source_url": "https://wstatic-prod-boc.krafton.com/entry/player/20231010/bFG3B8oh.png",
+      "verified_at": "2026-12-05",
+      "players": [
+        {
+          "player_id": "player-1061",
+          "nickname": "Earthzapalui",
+          "team_id": "team-41",
+          "status": "pgc_match_player_ids_and_official_profiles",
+          "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+          "tournament_nickname": "SP_Earthzapalui"
+        },
+        {
+          "player_id": "player-1063",
+          "nickname": "Jdaii",
+          "team_id": "team-41",
+          "status": "pgc_match_player_ids_and_official_profiles",
+          "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+          "tournament_nickname": "SP_Jdaii"
+        },
+        {
+          "player_id": "player-466",
+          "nickname": "ThanawatTH",
+          "team_id": "team-41",
+          "status": "pgc_match_player_ids_and_official_profiles",
+          "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+          "tournament_nickname": "SP_ThanawatTH"
+        },
+        {
+          "player_id": "player-1057",
+          "nickname": "Thunderz",
+          "team_id": "team-41",
+          "status": "pgc_match_player_ids_and_official_profiles",
+          "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+          "tournament_nickname": "SP_Thunderz"
+        }
+      ]
+    },
+    {
+      "team_id": "team-717",
+      "region": "INT",
+      "display_name": "FULL SENSE",
+      "competition": [
+        "PGC 2026"
+      ],
+      "roster_as_of": "2026-12-05",
+      "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+      "checked_at": "2026-12-05",
+      "verification_status": "pgc_match_player_ids_and_official_profiles",
+      "team_profile_url": "https://pubgesports.com/en/teams/717",
+      "team_announcement_url": "https://pubgesports.com/en/news/11316",
+      "roster_crosscheck_url": "https://tips.gg/article/pubg-global-championship-2026-teams-rosters/",
+      "local_asset_path": "logo-717.png",
+      "logo_source_url": "https://wstatic-prod-boc.krafton.com/common/team/20260316/ZjX6y0b0/FS-SQ-LIGHT%201.png",
+      "verified_at": "2026-12-05",
+      "players": [
+        {
+          "player_id": "player-55",
+          "nickname": "Belmoth",
+          "team_id": "team-717",
+          "status": "pgc_match_player_ids_and_official_profiles",
+          "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+          "tournament_nickname": "FS_Belmoth"
+        },
+        {
+          "player_id": "player-56",
+          "nickname": "Flash",
+          "team_id": "team-717",
+          "status": "pgc_match_player_ids_and_official_profiles",
+          "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+          "tournament_nickname": "FS_Flash"
+        },
+        {
+          "player_id": "player-1056",
+          "nickname": "Flukky",
+          "team_id": "team-717",
+          "status": "pgc_match_player_ids_and_official_profiles",
+          "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+          "tournament_nickname": "FS_Flukky"
+        },
+        {
+          "player_id": "player-1066",
+          "nickname": "Thanad0l",
+          "team_id": "team-717",
+          "status": "pgc_match_player_ids_and_official_profiles",
+          "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+          "tournament_nickname": "FS_Thanad0l"
+        }
+      ]
+    },
+    {
+      "team_id": "team-786",
+      "region": "INT",
+      "display_name": "Alpha Gaming",
+      "competition": [
+        "PGC 2026"
+      ],
+      "roster_as_of": "2026-12-05",
+      "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+      "checked_at": "2026-12-05",
+      "verification_status": "pgc_match_player_ids_and_official_profiles",
+      "team_profile_url": "https://pubgesports.com/en/teams/786",
+      "team_announcement_url": "https://pubgesports.com/en/news/11316",
+      "roster_crosscheck_url": "https://tips.gg/article/pubg-global-championship-2026-teams-rosters/",
+      "local_asset_path": "logo-786.png",
+      "logo_source_url": "https://wstatic-prod-boc.krafton.com/common/team/20260804/VAvYI86k/Frame%206398.png",
+      "verified_at": "2026-12-05",
+      "players": [
+        {
+          "player_id": "player-3186",
+          "nickname": "BinBlue",
+          "team_id": "team-786",
+          "status": "pgc_match_player_ids_and_official_profiles",
+          "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+          "tournament_nickname": "APG_BinBlue"
+        },
+        {
+          "player_id": "player-1690",
+          "nickname": "Destroyy",
+          "team_id": "team-786",
+          "status": "pgc_match_player_ids_and_official_profiles",
+          "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+          "tournament_nickname": "APG_Destroyy"
+        },
+        {
+          "player_id": "player-832",
+          "nickname": "SimonT",
+          "team_id": "team-786",
+          "status": "pgc_match_player_ids_and_official_profiles",
+          "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+          "tournament_nickname": "APG_SimonT"
+        },
+        {
+          "player_id": "player-2669",
+          "nickname": "YmCud",
+          "team_id": "team-786",
+          "status": "pgc_match_player_ids_and_official_profiles",
+          "source_url": "https://pubgesports.com/en/tournament/174?detailType=stats&STAT_TYPE=player&MATCH_BIG=443",
+          "tournament_nickname": "APG_YmCud"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#fffdf8">
+<title>PUBG 선수 취향표</title>
+<link rel="stylesheet" href="./style.css">
+<script type="module" src="./app.js"></script>
+</head>
+<body>
+  <header class="intro shell">
+    <p class="eyebrow">PUBG BATTLEGROUNDS <span>2026</span></p>
+    <h1>PUBG 선수 취향표</h1>
+    <p class="sub">PWS Phase 2 프로팀 · PGC 2026 출전팀</p>
+  </header>
+  <div class="toolbox">
+    <div class="shell controls">
+      <p class="hint">등급을 고르고 팀명이나 선수명을 눌러 색칠하세요.</p>
+      <div id="palette" class="palette" role="group" aria-label="취향 등급"></div>
+      <div class="toolbar">
+        <div id="filters" class="filters" role="group" aria-label="팀 범위"></div>
+        <button type="button" id="reset" class="quiet" disabled>초기화</button>
+        <button type="button" id="export" class="primary" disabled>PNG 저장</button>
+      </div>
+    </div>
+  </div>
+  <main class="shell">
+    <p id="notice" class="notice" role="status" hidden></p>
+    <div id="board" aria-busy="true"><p>로스터를 불러오는 중…</p></div>
+    <noscript>인터랙티브 취향표를 열려면 JavaScript가 실행되는 Work 앱 링크를 사용하세요.</noscript>
+    <footer><span>2026.12.05 확인 · 대회 등록 명단 기준</span><a href="./roster.json" target="_blank" rel="noopener">로스터 출처</a></footer>
+  </main>
+  <dialog id="export-dialog" aria-labelledby="png-title">
+    <div class="modal-head"><h2 id="png-title">PNG 미리보기</h2><button type="button" id="close" aria-label="미리보기 닫기">닫기</button></div>
+    <div class="modal-actions" id="save-options" hidden>
+      <button type="button" id="share" class="primary" hidden>이미지 공유</button>
+      <a id="download" class="primary" download>PNG 다운로드</a>
+      <a id="open-image" target="_blank" rel="noopener">이미지 열기</a>
+    </div>
+    <p id="png-help" role="status"></p>
+    <img id="png-image" alt="선택한 팀과 선수의 취향표 PNG" hidden>
+  </dialog>
+</body>
+</html>
